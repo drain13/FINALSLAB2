@@ -11,7 +11,7 @@ const rooms = [
 
 export const adminAccount = {
   name: "PalKu Admin",
-  email: "Admin",
+  email: "Admin@test.com",
   password: "Admin123",
   phone: "09170000000",
   role: "admin",
