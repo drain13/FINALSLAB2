@@ -53,7 +53,7 @@ export default function App() {
           </Routes>
         )}
       </main>
-      <footer className="border-t border-line py-4 text-center text-xs text-ink/60">Alon Hotel · 12 Bayview Road, General Trias, Cavite</footer>
+      <footer className="border-t border-line py-4 text-center text-xs text-ink/60">PalKu Hotel · 12 Bayview Road, General Trias, Cavite</footer>
     </div>
   );
 }
